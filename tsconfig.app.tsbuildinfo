@@ -1,0 +1,1 @@
+{"root":["./src/app.tsx","./src/main.tsx","./src/components/bamboobackground.tsx","./src/components/banditsprite.tsx","./src/components/combatoverlays.tsx","./src/data/banditdata.ts","./src/data/skills.ts","./src/hooks/usecombatinput.ts","./src/types/combat.ts","./src/utils/bambooforestengine.ts"],"version":"5.9.3"}
